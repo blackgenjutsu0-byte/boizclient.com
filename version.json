@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "url": "BoizLauncher-1.0.0.exe",
-  "sha256": "94c43e6e85f01c5bbaba6c0bb0cc91d63edccb9b4d9aa529e99fe02d48b75bbd",
-  "size": 787968,
-  "notes": "What's new in 1.0.0:\n- Fresh 1.0.1 build (version reset)\n- Same launcher as 1.3.3",
+  "version": "1.0.1",
+  "url": "BoizLauncher-1.0.1.exe",
+  "sha256": "0574bdb96f14fb7592116adf1445b2f628fa07dd120d7f17750dc0a93590cf2a",
+  "size": 792064,
+  "notes": "What's new in 1.0.1:\n- Explore Modrinth: new Texture packs tab - search and install packs straight into your resourcepacks folder\n- Resource packs are filtered for the Minecraft version selected in the launcher",
   "published": "2026-12-29"
 }
