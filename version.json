@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "url": "BoizLauncher-1.0.1.exe",
-  "sha256": "0574bdb96f14fb7592116adf1445b2f628fa07dd120d7f17750dc0a93590cf2a",
-  "size": 792064,
-  "notes": "What's new in 1.0.1:\n- Explore Modrinth: new Texture packs tab - search and install packs straight into your resourcepacks folder\n- Resource packs are filtered for the Minecraft version selected in the launcher",
+  "version": "1.0.2",
+  "url": "BoizLauncher-1.0.2.exe",
+  "sha256": "843ff886d1f9a53e7dc1a5caade95a0a7b9bad29336c9fa5dcbc206a75057ff8",
+  "size": 799232,
+  "notes": "What's new in 1.0.2:\n- New animated background: soft blue blurred light orbs drifting slowly behind the UI\n- Home, Versions, Skin and Settings panels are now slightly glassy so the blue glow passes behind the text",
   "published": "2026-12-29"
 }
