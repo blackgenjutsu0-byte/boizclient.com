@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
-  "url": "BoizLauncher-1.3.1.exe",
-  "sha256": "203bf4e9fa57f648a5c2869238f2c334b3e23cab73b08399fc95fa3e5ae122b2",
+  "version": "1.3.3",
+  "url": "BoizLauncher-1.3.3.exe",
+  "sha256": "564a749f1978ef5b7af80474fad7956093fcf722a7c56430b09772d6921b3925",
   "size": 787968,
-  "notes": "What's new in 1.3.1:\n- Practice release: uploaded to GitHub by hand\n- Same launcher as 1.3.0, new version",
+  "notes": "What's new in 1.3.3:\n- Practice release: 1.3.1 -> 1.3.3 update\n- Same launcher, new version",
   "published": "2026-12-29"
 }
