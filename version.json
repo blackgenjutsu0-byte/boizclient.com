@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "url": "BoizLauncher-1.0.2.exe",
-  "sha256": "843ff886d1f9a53e7dc1a5caade95a0a7b9bad29336c9fa5dcbc206a75057ff8",
-  "size": 799232,
-  "notes": "What's new in 1.0.2:\n- New animated background: soft blue blurred light orbs drifting slowly behind the UI\n- Home, Versions, Skin and Settings panels are now slightly glassy so the blue glow passes behind the text",
-  "published": "2026-12-29"
+  "version": "1.0.3",
+  "url": "BoizLauncher-1.0.3.exe",
+  "sha256": "b14d5e3ce688c1913bfc75c87b83d1878e4b19d68e49cc2b45c3efa64577f61f",
+  "size": 804352,
+  "notes": "What's new in 1.0.3:\n- Background orbs now animate at a smooth 60 fps (was ~25-30 fps)\n- Fixed the 3D skin preview lag: the turntable now runs at 60 fps and redraws only the preview stage instead of the whole page\n- The animated background now pauses while the launcher is hidden behind other windows or minimized (no idle CPU use)",
+  "published": "2026-12-30"
 }
