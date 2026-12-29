@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "url": "BoizLauncher-1.1.0.exe",
+  "sha256": "366766a319a1ac00e5f17d55fd08ac7f9f331d77928f1f7688bbd216aeb86974",
+  "size": 787968,
+  "notes": "What's new in 1.1.0:\n- Automatic updates from the web\n- Update dialog with progress and one-click restart\n- SHA-256 verified downloads with backup and rollback",
+  "published": "2026-12-29"
+}
