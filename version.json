@@ -1,8 +1,8 @@
 {
-  "version": "1.3.3",
-  "url": "BoizLauncher-1.3.3.exe",
-  "sha256": "564a749f1978ef5b7af80474fad7956093fcf722a7c56430b09772d6921b3925",
+  "version": "1.0.0",
+  "url": "BoizLauncher-1.0.0.exe",
+  "sha256": "94c43e6e85f01c5bbaba6c0bb0cc91d63edccb9b4d9aa529e99fe02d48b75bbd",
   "size": 787968,
-  "notes": "What's new in 1.3.3:\n- Practice release: 1.3.1 -> 1.3.3 update\n- Same launcher, new version",
+  "notes": "What's new in 1.0.0:\n- Fresh 1.0.0 build (version reset)\n- Same launcher as 1.3.3",
   "published": "2026-12-29"
 }
