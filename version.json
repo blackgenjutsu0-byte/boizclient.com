@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "url": "BoizLauncher-1.1.1.exe",
-  "sha256": "8517fefdef26a60cc793b9aa7015ecb2e2a5087663c03b4021ed7f8725d77116",
+  "version": "1.2.0",
+  "url": "BoizLauncher-1.2.0.exe",
+  "sha256": "076f58b7252e25b13ca4107a95ac4a293e84a16d63467ba33ea7ea66b01d6203",
   "size": 787968,
-  "notes": "What's new in 1.1.1:\n- Fixed update check (updates now come from the real site)\n- Automatic updates from the web",
+  "notes": "What's new in 1.2.0:\n- Live demo of the one-command update flow\n- Automatic update from boizclientcom.vercel.app",
   "published": "2026-12-29"
 }
